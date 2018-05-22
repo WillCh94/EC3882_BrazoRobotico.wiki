@@ -1,4 +1,4 @@
-EC3882 Laboratorio de Proyectos II
+= EC3882 Laboratorio de Proyectos II
 Profesor: 	Novel Certad
 Integrantes:	William Chacón	11-10189
 Oscar Moreno		14-10718
