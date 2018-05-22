@@ -23,6 +23,26 @@ Para esta fase, se procedió a enviar un mensaje desde el DemoQE a la pc. Dicho 
 
 Figura B: Protocolo utilizado para la prueba de comunicación entre DemoQE y PC
 
+En esta oportunidad se decidió trabajar con Processing y LabVIEW simultáneamente con la finalidad de probar cual software proporciona las mayores facilidades para el desarrollo del proyecto
+
 ## Resultados
+Durante el desarrollo de los eventos, finalmente se logró realizar con Processing. los resultados fueron completamente satisfactorios (ver Figura C, D, E y F)
 
 
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/sin_AltFrec.png)
+Figura C: Señal Sinusoidal de Alta Frecuencia
+
+
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/sin_bajFrec.png)
+Figura D: Señal Sinusoidal de Baja Frecuencia
+
+
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/cuadrada.png)
+Figura E: Señal Cuadrada
+
+
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/triangular.png)
+Figura F: Señal Triangular
+
+
+Sin embargo, se espera repetir esta fase utilizando el Software LabVIEW, pues se proyecta como el más adecuado para el desarrollo del proyecto.
