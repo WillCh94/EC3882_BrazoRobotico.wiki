@@ -1,0 +1,28 @@
+# Aquisición y Procesamiento de Datos
+
+Para esta práctica, se procedió a plantear un modelo que permitiera la comunicación entre el DemoQE, micro-procesador a utilizar, y la compuatadora.
+Para lograr esto, primordialmente se estableció un protocolo de comunicación para el envío de los datos en ambos sentidos. 
+el mismo consiste de lo siguiente.
+
+
+## Protocolo de Comunicaciones
+El Protocolo Planteado consiste de la siguiente extructura
+* El encabezado: constituido por un Byte que tiene la forma F#, donde F es una constante y # hace referencia al número de tramas enviadas en cada bloque
+* Las tramas: Como se desea enviar los datos completos capturados por cada senor y enviados a su canal correspondiente, tanto el canal digital, que tan solo requiere 1 bit, como el analógico, que contempla 12 bits por condiciones de diseño, se definen las tramas completas como pares de bytes. de esta forma, se puede enviar un conjunto de señales completas en cada trama.
+en la siguiente figura se muestra una especificación del Protocolo General. como se aprecia en la misma, el máximo de tramas posibles a enviar fundamentada en ese encabezado es de 15, destacando que el cero cuenta como no enviar ninguna trama.
+
+
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Pic/ProtocoloComunicacion.png)
+
+Figura A: Protocolo de comunicación a Implementar
+
+## Comunicación entre DemoQE y PC vía puerto serial
+Para esta fase, se procedió a enviar un mensaje desde el DemoQE a la pc. Dicho mensaje consistía en una señal sinosoidal proveniente del generador de funciones que, a través del puerto F0, cuyo correspondiente pin de salida es el 9. Para fines prácticos, el protocolo de comunicación implementado en esta etapa consistía de un cabezero F2, el cual señalaba solo se enviaría estrictamente 2 tramas durante toda la experiencia. En la figura B se encuentra el formado del protocolo reducido usado.
+
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Pic/ProtocoloParaComunDemoQEPC.png)
+
+Figura B: Protocolo utilizado para la prueba de comunicación entre DemoQE y PC
+
+
+
+
