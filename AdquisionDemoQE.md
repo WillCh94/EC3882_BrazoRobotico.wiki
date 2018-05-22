@@ -19,8 +19,6 @@ Figura A: Protocolo de comunicación a Implementar
 ## Comunicación entre DemoQE y PC vía puerto serial
 Para esta fase, se procedió a enviar un mensaje desde el DemoQE a la pc. Dicho mensaje consistía en una señal sinosoidal proveniente del generador de funciones que, a través del puerto F0, cuyo correspondiente pin de salida es el 9. Para fines prácticos, el protocolo de comunicación implementado en esta etapa consistía de un cabezero F2, el cual señalaba solo se enviaría estrictamente 2 tramas durante toda la experiencia. En la figura B se encuentra el formado del protocolo reducido usado.
 
-![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Pic/ProtocoloParaComunDemoQEPC.png)
-
 Figura B: Protocolo utilizado para la prueba de comunicación entre DemoQE y PC
 
 
