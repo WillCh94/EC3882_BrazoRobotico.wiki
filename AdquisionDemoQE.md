@@ -1,9 +1,9 @@
 # Aquisición y Procesamiento de Datos
 
-Para esta práctica, se procedió a plantear un modelo que permitiera la comunicación entre el DemoQE, micro-procesador a utilizar, y la compuatadora.
+Para esta práctica, se procedió a plantear un modelo que permitiera la comunicación entre el DemoQE MC9S08QE128, micro-procesador de freescale, y la compuatadora.
+inicialmente se planteó realizar la prueba de comunicación haciendo uso del potenciómetro, puerto PTA1, pero después se cambió el puerto al PTF0 y se procedió a introducir una señal Sinusoidal a la entrada del mismo.
 Para lograr esto, primordialmente se estableció un protocolo de comunicación para el envío de los datos en ambos sentidos. 
-el mismo consiste de lo siguiente.
-
+el mismo consiste de lo siguiente:
 
 ## Protocolo de Comunicaciones
 El Protocolo Planteado consiste de la siguiente extructura
@@ -23,6 +23,6 @@ Para esta fase, se procedió a enviar un mensaje desde el DemoQE a la pc. Dicho 
 
 Figura B: Protocolo utilizado para la prueba de comunicación entre DemoQE y PC
 
-
+## Resultados
 
 
