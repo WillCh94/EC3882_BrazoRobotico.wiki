@@ -6,7 +6,6 @@ Para lograr esto, primordialmente se estableció un protocolo de comunicación p
 el mismo consiste de lo siguiente:
 
 
-
 ![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Pic/Asignacion%20de%20Pines.jpg)
 
 Figura A: Asignación de Pines del DemoQE
@@ -26,7 +25,6 @@ Figura B: Protocolo de comunicación a Implementar
 ## Comunicación entre DemoQE y PC vía puerto serial
 Para esta fase, se procedió a enviar un mensaje desde el DemoQE a la pc. Dicho mensaje consistía en una señal sinusoidal proveniente del generador de funciones que, a través del puerto F0, cuyo correspondiente pin de salida es el 18 (ver Figura A). el pin 3 se usó para tierra. Para fines prácticos, el protocolo de comunicación implementado en esta etapa consistía de un cabezero F2, el cual señalaba solo se enviaría estrictamente 2 tramas durante toda la experiencia. En la figura C se encuentra el formado del protocolo reducido usado.
 
-
 ![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Pic/ProtocoloParaComunDemoQEPC.png)
 
 Figura C: Protocolo utilizado para la prueba de comunicación entre DemoQE y PC
@@ -34,23 +32,28 @@ Figura C: Protocolo utilizado para la prueba de comunicación entre DemoQE y PC
 En esta oportunidad se decidió trabajar con Processing y LabVIEW simultáneamente con la finalidad de probar cual software proporciona las mayores facilidades para el desarrollo del proyecto
 
 ## Resultados
-Durante el desarrollo de los eventos, finalmente se logró realizar con Processing. los resultados fueron completamente satisfactorios (ver Figura D, E, F y G)
+Durante el desarrollo de los eventos, finalmente se logró realizar con Processing. los resultados fueron completamente satisfactorios (ver Figura D, E, F, G y H)
+
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/señal%20sinusoidal%20a%2010khz.png)
+
+Figura D: Señal Sinusoidal a 10kHz
 
 
-![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/sin_AltFrec.png)
-Figura D: Señal Sinusoidal de Alta Frecuencia
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/señal%20sinusoidal%20a%201khz.png)
 
+Figura E: Señal Sinusoidal a 1kHz
 
-![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/sin_bajFrec.png)
-Figura E: Señal Sinusoidal de Baja Frecuencia
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/señal%20sinusoidal%20a%20100hz.png)
+
+Figura F: Señal Sinusoidal a 100Hz
 
 
 ![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/cuadrada.png)
-Figura F: Señal Cuadrada
+Figura G: Señal Cuadrada
 
 
 ![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/triangular.png)
-Figura G: Señal Triangular
+Figura H: Señal Triangular
 
 
 Sin embargo, se espera repetir esta fase utilizando el Software LabVIEW, pues se proyecta como el más adecuado para el desarrollo del proyecto.
