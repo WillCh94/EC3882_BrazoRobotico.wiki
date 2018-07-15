@@ -64,11 +64,11 @@ Componentes del Processor Expert
 Configuracion del CPU
 El ProccesorExpert permite realizar configuraciones basicas sobre el CPU
 
-* 1. CPU type: MC9S08QE128CLK
-* 1. Clock Settings: Interrupts Enabled
-* 1. High speed clock: Internal Clock 32.768 kHz
-* 1. Internal bus clock: 16.777216 MHz
-* 1. AD1 Convertidor ADC
+* CPU type: MC9S08QE128CLK
+* Clock Settings: Interrupts Enabled
+* High speed clock: Internal Clock 32.768 kHz
+* Internal bus clock: 16.777216 MHz
+* AD1 Convertidor ADC
 
 
 Los convertidores ADC fueron utilizados en el proyecto para obtener los valores de las señales analógicas, la configuración utilizada fue la siguiente:
@@ -91,3 +91,44 @@ PWM1: Pulse Width Modulation
 * Interrupt service/event: Deshabilitado
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
+
+PWM2: 
+
+* PWM or PPG device: TPM32
+* Output pin: PTC3
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
+PWM3: 
+
+* PWM or PPG device: TPM32
+* Output pin: PTC4
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
+PWM4:
+
+* PWM or PPG device: TPM32
+* Output pin: PTC5
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
+PWM5: 
+
+* PWM or PPG device: TPMCH3
+* Output pin: PTC0
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
+PWM5: 
+
+* PWM or PPG device: TPMCH3
+* Output pin: PTC1
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
