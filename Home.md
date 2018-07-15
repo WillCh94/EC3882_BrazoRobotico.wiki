@@ -1,13 +1,14 @@
 = EC3882 Laboratorio de Proyectos II
+
 Profesor: 	Novel Certad
 
-Integrantes:	William Chacón	11-10189
+* William Chacón	11-10189
 
-Oscar Moreno		14-10718
+* Oscar Moreno    14-10718
 
 
 
-# PROPUESTA DE PROYECTO: MECANISMO DE RECOLECCIÓN DE OBJETOS
+#  MECANISMO DE RECOLECCIÓN DE OBJETOS
 
 PLJ Robotics
 
