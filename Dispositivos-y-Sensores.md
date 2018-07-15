@@ -18,7 +18,7 @@ El datasheet lo puede encontrar [Aquí](https://github.com/WillCh94/EC3882_Brazo
 ![Sensores de Efecto Hall](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/Sensor%20de%20Efecto%20Hall.jpeg)
 
 
-###**Dispositivos**
+### **Dispositivos**
 
 * **Brazo Robótico:** Compuesto por 5 grados de libertad: base, codo, hombro, muñeca y pinza. El mismo se encontraba inicialmente controlado por un control con 5 palancas. El Manual de instructivo se encuentra [Aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/045947-an-01-ml-Robota_KSR10_USB_interf_en_nl_fr_es_de.pdf)
 
