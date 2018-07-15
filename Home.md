@@ -16,7 +16,9 @@ Empresa PLJ Robotics.
 
 **RESUMEN**
 
-En el presente trabajo se realizó el control de 3 grados de libertad a partir de 2 sensores digitales y 2 sensores analógicos. Los sensores digitales fueron 2 sensores de efecto Hall y los Analógicos fue un acelerómetro de 2 ejes. En este proyecto se utilizó un DemoQE como procesador de señales y comunicador con la computadora a través del puerto Serial. También se realizó una interfaz gráfica a partir del sowftware "Processing". El objetivo de este trabajo era reproducir La función principal del brazo, recoger objetos pequeños y ligeros dentro de sus dimensiones admisibles, fue lograda con éxito.
+En el presente trabajo se realizó el control de 3 grados de libertad a partir de 2 sensores digitales y 2 sensores analógicos. Los sensores digitales fueron 2 sensores de efecto Hall, con los que se controló el grado de libertad asociado a la pinza, y los Analógicos fue un acelerómetro de 2 ejes, que fueron utilizados para accionar los motores DC introducidos en el hombro y codo del robot. En este proyecto se utilizó un DemoQE como procesador principal, y único, del sistema, comunicando el mismo con la computadora a través del puerto Serial. De esta forma se transmitieron las señales para su posterior decodificación y presentaceión en pantalla con la interfaz gráfica. Dicha interfaz gráfica fue desarrollada en el sowftware "Processing". 
+
+El objetivo de este trabajo era reproducir La función principal del brazo, recoger objetos pequeños y ligeros dentro de sus dimensiones admisibles, así como capturar y mostrar en pantalla las señales pertinentes de los sensores, que reflejan interacción de los equipos electrónicos entre ellos y con la compuradora. Esto fue lograda con éxito.
 
 
 
