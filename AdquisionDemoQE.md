@@ -59,7 +59,7 @@ Figura H: Señal Triangular
 
 Para la configuracion del DEMOQE128 se utilizó Processor Expert, el cual es un sistema de desarrollo para crear y configurar, componentes que funcionan con los microprocesadores o tarjetas freeScale. Esta herramienta está disponible en el IDE de CodeWarrior.
 
-Componentes del Processor Expert
+**Componentes del Processor Expert**
 
 Configuracion del CPU
 El ProccesorExpert permite realizar configuraciones basicas sobre el CPU
@@ -84,7 +84,7 @@ Los convertidores ADC fueron utilizados en el proyecto para obtener los valores 
 * AS1 Serial Asincrono
 
 
-PWM1: Pulse Width Modulation
+**PWM1: Pulse Width Modulation**
 
 * PWM or PPG device: TPM32
 * Output pin: PTC2
@@ -92,7 +92,7 @@ PWM1: Pulse Width Modulation
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-PWM2: 
+**PWM2: **
 
 * PWM or PPG device: TPM32
 * Output pin: PTC3
@@ -100,7 +100,7 @@ PWM2:
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-PWM3: 
+**PWM3: **
 
 * PWM or PPG device: TPM32
 * Output pin: PTC4
@@ -108,7 +108,7 @@ PWM3:
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-PWM4:
+**PWM4:**
 
 * PWM or PPG device: TPM32
 * Output pin: PTC5
@@ -116,7 +116,7 @@ PWM4:
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-PWM5: 
+**PWM5: **
 
 * PWM or PPG device: TPMCH3
 * Output pin: PTA0
@@ -124,7 +124,7 @@ PWM5:
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-PWM6: 
+**PWM6: **
 
 * PWM or PPG device: TPMCH3
 * Output pin: PTB5
@@ -132,17 +132,17 @@ PWM6:
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-BitIO: Bit0
+**BitIO: Bit0**
 
 * Pin for IO: PTC0_TPM3CH0
 * Direction: Input
 
-BitIO: Bit1
+**BitIO: Bit1**
 
 * Pin for IO: PTC1_TPM3CH1
 * Direction: Input
 
-BitIO: Bit2
+**BitIO: Bit2**
 
 * Pin for IO: PTA2
 * Direction: Input
