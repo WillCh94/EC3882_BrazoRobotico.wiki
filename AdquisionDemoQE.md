@@ -92,7 +92,7 @@ Los convertidores ADC fueron utilizados en el proyecto para obtener los valores 
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-**PWM2: **
+**PWM2:**
 
 * PWM or PPG device: TPM32
 * Output pin: PTC3
@@ -100,7 +100,7 @@ Los convertidores ADC fueron utilizados en el proyecto para obtener los valores 
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-**PWM3: **
+**PWM3:**
 
 * PWM or PPG device: TPM32
 * Output pin: PTC4
@@ -116,7 +116,7 @@ Los convertidores ADC fueron utilizados en el proyecto para obtener los valores 
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-**PWM5: **
+**PWM5:**
 
 * PWM or PPG device: TPMCH3
 * Output pin: PTA0
@@ -124,7 +124,7 @@ Los convertidores ADC fueron utilizados en el proyecto para obtener los valores 
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-**PWM6: **
+**PWM6:**
 
 * PWM or PPG device: TPMCH3
 * Output pin: PTB5
