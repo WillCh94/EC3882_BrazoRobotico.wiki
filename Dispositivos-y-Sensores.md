@@ -10,6 +10,7 @@
 
 ![Aceletrómetro de 2 ejes](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/Acelerómetro.jpeg)
 
+![Puertos del l293d](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/L293D%20puertos.jpeg)
 
 ### Sensores Digitales
 * Sensores de Efecto Hall: conforme se acerca un campo magnético, dependiendo de su intensidad según el umbral establecido, 
