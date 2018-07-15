@@ -39,6 +39,6 @@ El datasheet lo puede encontrar [Aquí](https://github.com/WillCh94/EC3882_Brazo
 ![Driver L293D](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/L293D.jpeg)
 
 
-![Puertos del l293d](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/L293D%20puertos.jpeg)
+![Puertos del L293D](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/L293D-with-motors-768x362.png)
 
-todos los datasheet puede verse en [este link](https://github.com/WillCh94/EC3882_BrazoRobotico/tree/master/Entrega%20Final/DataSheets)
+Todos los datasheets puede verse en [este link](https://github.com/WillCh94/EC3882_BrazoRobotico/tree/master/Entrega%20Final/DataSheets)
