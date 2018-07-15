@@ -11,6 +11,11 @@ Oscar Moreno		14-10718
 
 PLJ Robotics
 
+RESUMEN
+En el presente trabajo se realizó el control de 3 grados de libertad a partir de 2 sensores digitales y 2 sensores analógicos. Los sensores digitales fueron 2 sensores de efecto Hall y los Analógicos fue un acelerómetro de 2 ejes. En este proyecto se utilizó un DemoQE como procesador de señales y comunicador con la computadora a través del puerto Serial. También se realizó una interfaz gráfica a partir del sowftware "Processing". El objetivo de este trabajo era reproducir La función principal del brazo, recoger objetos pequeños y ligeros dentro de sus dimensiones admisibles, fue lograda con éxito.
+
+
+
 OBJETIVOS
 
 General
