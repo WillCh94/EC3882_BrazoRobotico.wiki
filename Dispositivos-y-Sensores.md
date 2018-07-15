@@ -10,8 +10,6 @@
 
 ![Aceletrómetro de 2 ejes](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/Acelerómetro.jpeg)
 
-![Puertos del l293d](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/L293D%20puertos.jpeg)
-
 ### Sensores Digitales
 * Sensores de Efecto Hall: conforme se acerca un campo magnético, dependiendo de su intensidad según el umbral establecido, 
            puede salir 0 voltios o 5 voltios. El datasheet del mismo se encuentra [Aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/HAL504.pdf)
@@ -40,5 +38,6 @@
 ![Puente H utilizado](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/L293D.jpeg)
 
 
+![Puertos del l293d](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/L293D%20puertos.jpeg)
 
 todos los datasheet puede verse en [este link](https://github.com/WillCh94/EC3882_BrazoRobotico/tree/master/Entrega%20Final/DataSheets)
