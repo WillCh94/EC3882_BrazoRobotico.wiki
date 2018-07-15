@@ -39,7 +39,7 @@ Al momento de incorporar los sensores analógicos, se debe tener en cuenta dicha
 ## Alimentación de los Canales Digitales
 
 
-![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/medición%20canales%20de%20alimentación/salida%20canal%20digital%20sin%20zener%20vs%20entrada.jpeg)
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/medici%C3%B3n%20canales%20de%20alimentaci%C3%B3n/salida%20canal%20digital%20sin%20zener%20vs%20entrada.jpeg)
 
 Figura 6: Salida sin Zener VS Entrada para el Canal Digital
 
