@@ -1,4 +1,4 @@
-# RESULTADOS FINALES
+#**RESULTADOS FINALES**
 
 El proyecto se vio reducido por razones de tiempo a solo controlar el hombro y codo del brazo robótico a partir de 2 acelerómetros, mientras que las pinzas fueron controlados por 2 sensores de efecto Hall
 
