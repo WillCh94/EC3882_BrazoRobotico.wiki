@@ -5,9 +5,7 @@ Al culminar la interfaz gráfica, se obtuvo un modelo que permitiese al usuario 
 Figura 1: Interfaz gráfica final
 
 
-
-
-![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/interfaz%20final.jpeg)
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/InD.jpg)
 Figura 1.2: Interfaz gráfica final mostrando el sensor digital 1.
 
 La misma tiene muchas funciones de utilidad para el usuario, permitiendo acomodar el gráfico de la señal a conveniencia para su mejor apreciación. Para explicar el funcionamiento de la misma, se recurre a su correspondiente diagrama de bloques, presentado en la Figura 2.
