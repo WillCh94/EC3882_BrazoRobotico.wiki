@@ -16,9 +16,9 @@
 
 ##Dispositivos
 
-* Brazo Robótico: Compuesto por 5 grados de libertad: base, codo, hombro, muñeca y pinza. El mismo se encontraba inicialmente controlado por un control con 5 palancas. El Manual de instructivo se encuentra [aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/045947-an-01-ml-Robota_KSR10_USB_interf_en_nl_fr_es_de.pdf)
+* Brazo Robótico: Compuesto por 5 grados de libertad: base, codo, hombro, muñeca y pinza. El mismo se encontraba inicialmente controlado por un control con 5 palancas. El Manual de instructivo se encuentra [Aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/045947-an-01-ml-Robota_KSR10_USB_interf_en_nl_fr_es_de.pdf)
 
-* regulador de 5 voltios lm294: permite mantener una entrada de voltaje de 3 Voltios a todos los dispoisitvos conectados a este. El datasheet del mismo se encuentra [aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/lm294.pdf)
+* regulador de 5 voltios lm294: permite mantener una entrada de voltaje de 3 Voltios a todos los dispoisitvos conectados a este. El datasheet del mismo se encuentra [Aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/lm294.pdf)
 
 * Regulador de 3 voltios lm317: permite mantener una entrada de voltaje de 3 Voltios a todos los dispositivos conectados a éste. El datasheet del mismo se encuentra [Aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/lm317.pdf)
 
