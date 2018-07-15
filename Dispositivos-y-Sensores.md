@@ -3,7 +3,7 @@
 ### **Sensores Analógicos**
 *** Acelerómetro de 2 ejes: **conforme se mueve el mismo, se genera un voltaje entre 0 y 3 voltios.
 
-        -Grados de libertad: * eje x: corresponde a la rotación sobre el eje paralelo a los cables conectados a su entrada
+        Grados de libertad: * eje x: corresponde a la rotación sobre el eje paralelo a los cables conectados a su entrada
                              * eje y: corresponde a la rotación de arriba a abajo tomando como punto de rotación el punto de conexión de los cables.
            El datasheet lo puede encontrar [Aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/MMA6231Q.pdf)
 
