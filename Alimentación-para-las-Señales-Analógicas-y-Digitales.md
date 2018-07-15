@@ -1,22 +1,22 @@
-Para este proyecto se implementaron los circuitos de alimentación conformado por reguladores de voltajes que permitiesen mantener el voltaje necesario para la circuitería desde la alimentación de 7v. El primer regulador aseguraba una salida de 5V mientras que el segundo aseguraba una salida de 3V. para cada tipo de sensor se instaló un circuito de protección, tanto para los canales digitales como para los canales analógicos, alimentados por el regulador de 5v. Dichos circuitos se pueden apreciar en las Figuras 1, 2 y 3.
+Para este proyecto se implementaron los circuitos de alimentación conformado por reguladores de voltajes que permitiesen mantener el voltaje necesario para la circuitería desde la alimentación de 7v. El primer regulador aseguraba una salida de 5V mientras que el segundo aseguraba una salida de 3V. Para cada tipo de sensor se instaló un circuito de acondicionamiento, tanto para los canales digitales como para los canales analógicos, alimentados por el regulador de 5v. Dichos circuitos se pueden apreciar en las Figuras 1, 2 y 3.
 
 
 ![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/Regulación%20Voltaje.png)
 
-Figura 1: Reguladores de Voltajes para las alimentaciones de 5 y 3 voltios
+Figura 1: Reguladores de Voltajes para las alimentaciones de 5 y 3 Voltios.
 
 
 ![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/Adquisición%20Digital.png)
 
-Figura 2: Circuito de Protección para Canales Digitales
+Figura 2: Circuito de acondicionamiento para señales Digitales.
 
 
 ![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/Adquisición%20Analógica.png)
 
-Figura 3: Circuito de Protección para Canales Analógicos
+Figura 3: Circuito de acondicionamiento para señales Analógicas.
 
 
-Una vez instalado estos circuitos se procedió a medir las entradas pertinentes a las alimentaciones de los canales digitales (Figura 6 y Figura 7) y analógicos correspondientes (Figura 4 y Figura 5). A su vez, dicha medición se realizó considerando, tanto conectado como no conectado, un Diodo Zener en paralelo con la salida de ambos canales.
+Una vez instalados estos circuitos, se procedió a medir las entradas pertinentes a las alimentaciones de los canales digitales (Figura 6 y Figura 7) y analógicos correspondientes (Figura 4 y Figura 5). A su vez, dicha medición se realizó considerando, tanto conectado como no conectado, un Diodo Zener en paralelo con la salida de ambos canales.
 Los efectos para cada canal se presentan a continuación:
 
 ## Alimentación de los Canales Analógicos
