@@ -57,7 +57,7 @@ Figura H: Señal Triangular
 
 ## Configuración del DemoQE
 
-Para la configuracion del DEMOQE128 se utilizó Processor Expert, el cual es un sistema de desarrollo para crear y configurar, componentes que funcionan con los microprocesadores o tarjetas freeScale. Esta herramienta está disponible en el IDE de CodeWarrior.
+Para la configuracion del DEMOQE128 se utilizó Processor Expert, el cual es un sistema de desarrollo para crear y configurar componentes que funcionan con los microprocesadores o tarjetas freescale. Esta herramienta está disponible en el IDE de CodeWarrior.
 
 **Componentes del Processor Expert**
 
