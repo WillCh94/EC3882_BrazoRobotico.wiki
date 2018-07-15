@@ -44,7 +44,7 @@ Al momento de incorporar los sensores analógicos, se debe tener en cuenta dicha
 Figura 6: Salida sin Zener VS Entrada para el Canal Digital
 
 
-![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/medición%20canales%20de%20alimentación/salida%20canal%20digital%20con%20zener%20vs%20entrada.jpeg)
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/salida%20canal%20digital%20con%20zener%20vs%20entrada.jpeg)
 
 Figura 7: Salida con Zener VS Entrada para el Canal Digital
 
