@@ -1,4 +1,4 @@
-###**Futuro del Proyecto**
+**Futuro del Proyecto**
 
 En esta pagina se explica la propuesta planteada inicialmente y nuestros objeivos futuros.  
 
