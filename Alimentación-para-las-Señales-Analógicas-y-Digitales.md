@@ -27,7 +27,7 @@ Los efectos para cada canal se presentan a continuación:
 Figura 4: Salida Sin Zener VS Entrada para el Canal Analógico
 
 
-![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/medición%20canales%20de%20alimentación/salida%20canal%20analogico%20con%20zener%20vs%20entrada.jpeg)
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/salida%20canal%20analogico%20con%20zener%20vs%20entrada.jpeg)
 
 Figura 5: Salida con Zener VS Entrada para el Canal Analógico
 
