@@ -6,5 +6,4 @@ En este proyecto, se logró realizar el control eficiente de los grados de liber
 
 Adicionalmente en la interfaz gráfica se logró graficar adecuadamente las señales capturadas en el puerto serial.
 
-los vídeos del experimento pueden ser vistos [https://github.com/WillCh94/EC3882_BrazoRobotico/tree/master/Entrega%20Final/videos](Aquí)
-
+los vídeos del experimento pueden ser vistos [Aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/tree/master/Entrega%20Final/videos)
