@@ -4,8 +4,9 @@
 *** Acelerómetro de 2 ejes: **conforme se mueve el mismo, se genera un voltaje entre 0 y 3 voltios.
 
         Grados de libertad: * eje x: corresponde a la rotación sobre el eje paralelo a los cables conectados a su entrada
-                             * eje y: corresponde a la rotación de arriba a abajo tomando como punto de rotación el punto de conexión de los cables.
-           El datasheet lo puede encontrar [Aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/MMA6231Q.pdf)
+                            * eje y: corresponde a la rotación de arriba a abajo tomando como punto de rotación el punto de conexión de los cables.
+           
+El datasheet lo puede encontrar [Aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/MMA6231Q.pdf)
 
 
 ![Aceletrómetro de 2 ejes](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/Acelerómetro.jpeg)
@@ -17,7 +18,7 @@
 ![Sensores de Efecto Hall](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/Sensor%20de%20Efecto%20Hall.jpeg)
 
 
-##**Dispositivos**
+###**Dispositivos**
 
 * **Brazo Robótico:** Compuesto por 5 grados de libertad: base, codo, hombro, muñeca y pinza. El mismo se encontraba inicialmente controlado por un control con 5 palancas. El Manual de instructivo se encuentra [Aquí](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/DataSheets/045947-an-01-ml-Robota_KSR10_USB_interf_en_nl_fr_es_de.pdf)
 
