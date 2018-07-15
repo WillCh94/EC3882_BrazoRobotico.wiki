@@ -22,7 +22,7 @@ Los efectos para cada canal se presentan a continuación:
 ## Alimentación de los Canales Analógicos
 
 
-![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/medición%20canales%20de%20alimentación/salida%20canal%20analógico%20sin%20zener%20vs%20entrada.jpeg)
+![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/medici%C3%B3n%20canales%20de%20alimentaci%C3%B3n/salida%20canal%20anal%C3%B3gico%20sin%20zener%20vs%20entrada.jpeg)
 
 Figura 4: Salida Sin Zener VS Entrada para el Canal Analógico
 
