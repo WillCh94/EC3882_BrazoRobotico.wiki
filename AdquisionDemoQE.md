@@ -119,16 +119,30 @@ PWM4:
 PWM5: 
 
 * PWM or PPG device: TPMCH3
-* Output pin: PTC0
+* Output pin: PTA0
 * Interrupt service/event: Deshabilitado
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
-PWM5: 
+PWM6: 
 
 * PWM or PPG device: TPMCH3
-* Output pin: PTC1
+* Output pin: PTB5
 * Interrupt service/event: Deshabilitado
 * Periodo: 15 mseg
 * Starting pulse width: 0ms
 
+BitIO: Bit0
+
+* Pin for IO: PTC0_TPM3CH0
+* Direction: Input
+
+BitIO: Bit1
+
+* Pin for IO: PTC1_TPM3CH1
+* Direction: Input
+
+BitIO: Bit2
+
+* Pin for IO: PTA2
+* Direction: Input
