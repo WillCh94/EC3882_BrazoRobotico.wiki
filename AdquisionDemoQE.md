@@ -1,6 +1,6 @@
 # Aquisición y Procesamiento de Datos
 
-Para esta práctica, se procedió a plantear un modelo que permitiera la comunicación entre el DemoQE MC9S08QE128, micro-procesador de freescale, y la compuatadora.
+Se procedió a plantear un modelo que permitiera la comunicación entre el DemoQE MC9S08QE128, micro-procesador de freescale, y la computadora.
 inicialmente se planteó realizar la prueba de comunicación haciendo uso del potenciómetro, puerto PTA1, pero después se cambió el puerto al PTF0 y se procedió a introducir una señal Sinusoidal a la entrada del mismo. La asignación de pines se aprecia en la figura A.
 Para lograr esto, primordialmente se estableció un protocolo de comunicación para el envío de los datos en ambos sentidos. 
 el mismo consiste de lo siguiente:
@@ -23,13 +23,13 @@ en la siguiente figura se muestra una especificación del Protocolo General. com
 Figura B: Protocolo de comunicación a Implementar
 
 ## Comunicación entre DemoQE y PC vía puerto serial
-Para esta fase, se procedió a enviar un mensaje desde el DemoQE a la pc. Dicho mensaje consistía en una señal sinusoidal proveniente del generador de funciones que, a través del puerto F0, cuyo correspondiente pin de salida es el 18 (ver Figura A). el pin 3 se usó para tierra. Para fines prácticos, el protocolo de comunicación implementado en esta etapa consistía de un cabezero F2, el cual señalaba solo se enviaría estrictamente 2 tramas durante toda la experiencia. En la figura C se encuentra el formado del protocolo reducido usado.
+Para esta fase, se procedió a enviar un mensaje desde el DemoQE a la pc. Dicho mensaje consistía en una señal sinusoidal proveniente del generador de funciones que, a través del puerto F0, cuyo correspondiente pin de salida es el 18 (ver Figura A). el pin 3 se usó para tierra. Para fines prácticos, el protocolo de comunicación implementado en esta etapa consistía de un cabecero F2, el cual señalaba que solo se enviarían estrictamente 2 tramas durante toda la experiencia. En la figura C se encuentra el formado del protocolo reducido usado.
 
 ![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Pic/ProtocoloParaComunDemoQEPC.png)
 
 Figura C: Protocolo utilizado para la prueba de comunicación entre DemoQE y PC
 
-En esta oportunidad se decidió trabajar con Processing y LabVIEW simultáneamente con la finalidad de probar cual software proporciona las mayores facilidades para el desarrollo del proyecto
+En esta oportunidad se decidió trabajar con Processing y LabVIEW simultáneamente con la finalidad de probar cual software proporciona las mayores facilidades para el desarrollo del proyecto.
 
 ## Resultados
 Durante el desarrollo de los eventos, finalmente se logró realizar con Processing. los resultados fueron completamente satisfactorios (ver Figura D, E, F, G y H)
@@ -55,5 +55,46 @@ Figura G: Señal Cuadrada
 ![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Primera%20Comunicación%20Serial/Processing/triangular.png)
 Figura H: Señal Triangular
 
+## Configuración del DemoQE
 
-Sin embargo, se espera repetir esta fase utilizando el Software LabVIEW, pues se proyecta como el más adecuado para el desarrollo del proyecto.
+Para la configuracion del DEMOQE128 se utilizó Processor Expert, el cual es un sistema de desarrollo para crear y configurar, componentes que funcionan con los microprocesadores o tarjetas freeScale. Esta herramienta está disponible en el IDE de CodeWarrior.
+
+Componentes del Processor Expert
+Configuracion del CPU
+El ProccesorExpert permite realizar configuraciones basicas sobre el CPU
+
+CPU type: MC9S08QE128CLK
+Clock Settings: Interrupts Enabled
+High speed clock: Internal Clock 32.768 kHz
+Internal bus clock: 16.777216 MHz
+AD1 Convertidor ADC
+Los convertidores ADC fueron utilizados en el proyecto para obtener los valores de las señales analogicas en forma binaria, la configuración utlizada fue la siguiente:
+
+A/D converter: ADC
+Sharing: Deshabilitado
+Interrupt service/event: Habilitado
+A/D Channels: 2
+Channel0: PTA0
+Channel1: PTA1
+A/D resolution: autoselect
+Conversion time: 11.5 uS
+AS1 Serial Asincrono
+En este componente se configuro las caracteristicas de la comunicacion puerto serial entre el microcontrolador y el computador.
+
+Channel: SC1
+Interrupt service/event: Habilitado
+Input buffer size: 16
+Output Buffer size: 16
+Parity: none
+Width: 8bits
+Stop bit: 1
+Baud Rate: 115200 baudios
+PWM1: Pulse Wave Modulator
+
+
+PWM or PPG device: TPM32
+Output pin: PTC2
+Interrupt service/event: Habilitado
+Periodo: 1 seg
+Starting pulse width: 1ms
+Cap1: Capture
