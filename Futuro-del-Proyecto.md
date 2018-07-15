@@ -16,10 +16,14 @@ Desarrollar un sistema controlado por un usuario que permita la recolección obj
 
 ### **Específicos**
 
-•	Definir un circuito que proporcione el control manual de los grados de libertad propios del brazo robótico para tomar los objetos y colocarlos en sus respectivos repositorios.
-•	Postular un sistema independiente a control manual del brazo robótico que permita el accionamiento en ambos sentidos de las pinzas del mismo.
-•	Desarrollar un Sistema de detección de colores que permita identificar si los objetos que pasan a través del mismo son Rojo, Verde, Azul, Blanco, Negro o de otro color.
-•	Establecer un mecanismo de detección de entrada y salida de objetos que permita llevar un conteo propio a cada repositorio de la cantidad de objetos colocados, así como si el mismo se llenó o no.
+•Definir un circuito que proporcione el control manual de los grados de libertad propios del brazo robótico para tomar los objetos y colocarlos en sus respectivos repositorios.
+
+•Postular un sistema independiente a control manual del brazo robótico que permita el accionamiento en ambos sentidos de las pinzas del mismo.
+
+•Desarrollar un Sistema de detección de colores que permita identificar si los objetos que pasan a través del mismo son Rojo, Verde, Azul, Blanco, Negro o de otro color.
+
+•Establecer un mecanismo de detección de entrada y salida de objetos que permita llevar un conteo propio a cada repositorio de la cantidad de objetos colocados, así como si el mismo se llenó o no.
+
 
 **DESCRIPCIÓN DEL SISTEMA GLOBAL**
 
