@@ -1,4 +1,4 @@
-Al culminar la interfaz gráfica, se obtuvo un modelo que permitiese al usuario seleccionar la señal a presentar así como la capacidad de trasladarla, ampliarla o reducirla, cambiar el tamaño del eje temporal, mover ele eje, entre otras funciones. A continuación se muestra una imagen de la interfaz.
+Al culminar la interfaz gráfica, se obtuvo un modelo que permitiese al usuario seleccionar la señal a presentar así como la capacidad de trasladarla, ampliarla o reducirla, cambiar el tamaño del eje temporal, mover el eje, entre otras funciones. A continuación se muestra una imagen de la interfaz.
 
 ![](https://github.com/WillCh94/EC3882_BrazoRobotico/blob/master/Entrega%20Final/Pic/interfaz%20final.jpeg)
 
